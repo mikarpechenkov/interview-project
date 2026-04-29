@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - include:
+      file: db/migration/changeset/01-create-orders-table.sql
+  - include:
+      file: db/migration/changeset/02-create-products-orders.sql
+  - include:
+      file: db/migration/changeset/03-create-order-items-table.sql
+  - include:
+      file: db/migration/changeset/04-create-orders-user-id-index.sql
+  - include:
+      file: db/migration/changeset/05-create-orders-status-index.sql
+  - include:
+      file: db/migration/changeset/seed-test-products-data.sql
