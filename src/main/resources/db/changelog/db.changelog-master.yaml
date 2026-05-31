@@ -11,3 +11,7 @@ databaseChangeLog:
       file: db/migration/changeset/05-create-orders-status-index.sql
   - include:
       file: db/migration/changeset/seed-test-products-data.sql
+  - include:
+      file: db/migration/changeset/06-create-users-table.sql
+  - include:
+      file: db/migration/changeset/seed-test-users-data.sql
